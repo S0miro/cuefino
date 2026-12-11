@@ -8,9 +8,10 @@
     responsibility:'safety/#responsibility', 'responsibility-title':'safety/#responsibility-title',
     faq:'faq/#faq', preregister:'preregister/', 'registration-privacy':'preregister/#registration-privacy'
   };
+  const legacyDestination = id => Object.hasOwn(legacy, id) ? legacy[id] : undefined;
   function migrateLegacyAnchor() {
     if (![root.pathname,root.pathname+'index.html'].includes(location.pathname)) return;
-    const destination = legacy[location.hash.slice(1)];
+    const destination = legacyDestination(location.hash.slice(1));
     if (destination) location.replace(new URL(destination,root).href);
   }
   migrateLegacyAnchor();
@@ -20,10 +21,10 @@
   const navigation = header.querySelector('.primary-nav');
   const mobileNav = matchMedia('(max-width:900px)');
   const setMenu = open => {
+    menuButton.hidden = !mobileNav.matches;
     navigation.hidden = mobileNav.matches && !open;
     menuButton.setAttribute('aria-expanded', String(mobileNav.matches && open));
   };
-  menuButton.hidden = false;
   setMenu(false);
   menuButton.addEventListener('click', () => setMenu(navigation.hidden));
   header.addEventListener('keydown', event => {
@@ -43,9 +44,16 @@
   });
   mobileNav.addEventListener('change', () => {
     // Keep focus visible when resizing an open menu to mobile or hiding the toggle on PC.
-    if (mobileNav.matches && navigation.contains(document.activeElement)) menuButton.focus();
-    if (!mobileNav.matches && document.activeElement === menuButton) navigation.querySelector('a[aria-current="page"]').focus();
+    if (mobileNav.matches && navigation.contains(document.activeElement)) {
+      menuButton.hidden = false;
+      menuButton.focus();
+    }
+    const restoreDesktopFocus = !mobileNav.matches && document.activeElement === menuButton;
     setMenu(false);
+    if (restoreDesktopFocus) {
+      const destination = navigation.querySelector('a[aria-current="page"]') || header.querySelector('.brand');
+      destination.focus();
+    }
   });
   const updateOffset = () => document.documentElement.style.setProperty('--header-offset',Math.ceil(header.getBoundingClientRect().height+18)+'px');
   updateOffset();
@@ -54,7 +62,7 @@
     const id = location.hash.slice(1);
     const home = document.body.classList.contains('site-home');
     if (!document.body.classList.contains('detail-page') && !home) return;
-    if (home && legacy[id]) return;
+    if (home && legacyDestination(id)) return;
     const target = document.getElementById(id);
     for (let parent = target?.parentElement; parent; parent = parent.parentElement) {
       if (parent.tagName === 'DETAILS') parent.open = true;
