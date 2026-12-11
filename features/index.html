@@ -11,7 +11,7 @@
         <a href="../about/">開発理念</a>
         <a href="../faq/">FAQ</a>
         <a href="../preregister/">事前登録</a>
-      </nav><span class="release-badge">制作中</span></div></header><main id="main" tabindex="-1">
+      </nav></div></header><main id="main" tabindex="-1">
     <div class="wrap page-heading">
       <a class="back-link" href="../">← シリーズトップ</a>
       <h1>Cuefinoの製品比較</h1>
@@ -21,44 +21,46 @@
     <section id="features" class="content-section info-block" tabindex="-1">
       <h2>製品ラインアップを比べる</h2>
       <div class="comparison-table">
-        <table>
-          <caption>Cut・Script・Subtitleの比較</caption>
-          <thead>
-            <tr><th scope="col">項目</th><th scope="col" class="product-cut"><a href="../cut/">Cut</a></th><th scope="col" class="product-script"><a href="../script/">Script</a></th><th scope="col" class="product-subtitle"><a href="../subtitle/">Subtitle</a></th></tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">目的</th><td>カット編集</td><td>台本制作・音声配置</td><td>字幕の読みやすさ</td></tr>
-            <tr><th scope="row">主な機能</th><td>波形・低音量・映像変化の分析、区間編集と確認付き反映</td><td>台本編集、CSV / TSV、キャラクター設定、AI支援と音声配置</td><td>改行・分割・文字サイズ、書式推薦、視認性評価と確認付き反映</td></tr>
-            <tr><th scope="row">開発状況</th><td>無料ベータ候補。AIカット提案・複数音声の同期カットは次期開発・検証項目</td><td>開発中。一部の実機確認と長尺台本での評価が残る</td><td>開発中。高度な装飾、実AIの品質、製品間の共存を検証中</td></tr>
-            <tr><th scope="row">提供状況</th><td>無料ベータ公開準備中</td><td>配布・販売は公開準備中</td><td>配布・販売は公開準備中</td></tr>
-          </tbody>
-        </table>
+        <!-- BEGIN GENERATED: comparison -->
+<table>
+<caption>製品比較</caption>
+<thead><tr><th scope="col">項目</th><th scope="col" class="product-cut"><a href="../cut/">Cut</a></th><th scope="col" class="product-script"><a href="../script/">Script</a></th><th scope="col" class="product-subtitle"><a href="../subtitle/">Subtitle</a></th></tr></thead>
+<tbody>
+<tr><th scope="row">目的</th><td>カット編集</td><td>台本と音声配置</td><td>字幕の読みやすさ</td></tr>
+<tr><th scope="row">主な機能</th><td>波形表示と低音量区間の検出、映像変化を分析し、確認する箇所を絞り込み、残す区間・カット区間の境界を編集、編集案を確認してから一括反映、対応操作の Undo / Redo と復元支援</td><td>台本編集と CSV / TSV の入出力、キャラクター・シリーズ設定と参考文体の再利用、AIによる台本生成支援と、選択行だけの部分修正、YMM4での音声生成・配置確認、原稿の保存・復旧支援</td><td>字幕の文字量・表示領域の分析、改行・分割・文字サイズ調整、テロップ書式の推薦とプリセット管理、利用者の好みの学習と背景に応じた視認性評価、変更内容を確認してからの書式反映</td></tr>
+<tr><th scope="row">開発状況</th><td>波形・映像の分析、区間編集、確認付き反映と復元支援は無料ベータ候補の機能です。対応形式・音声同期を含む実際の編集環境での検証が残っています。</td><td>台本編集から音声の生成・配置確認まで、代表的な操作の実機確認が進んでいます。</td><td>一部の字幕調整、確認付き反映、バックアップと Undo / Redo は、実際のYMM4で確認しています。</td></tr>
+<tr><th scope="row">提供状況</th><td>無料ベータ公開準備中</td><td>開発中</td><td>開発中</td></tr>
+</tbody>
+</table>
+<!-- END GENERATED: comparison -->
       </div>
-      <p class="lineup-followup">無料版と有料版の機能配分、価格、公開時期は検討中です。<a href="../#suite">将来の統合製品 Cuefino Suite</a> もご覧ください。</p>
+      <p class="lineup-followup"><a href="../suite/">Cuefino Suite の詳細</a></p>
     </section>
 <section id="subtitles" class="demo-section" tabindex="-1"><div class="wrap demo-layout"><div><p class="eyebrow">SUBTITLE PREVIEW</p><h2>見やすい字幕へ<br>調整は、自分で選ぶ</h2><p>3つのスイッチで、字幕の調整イメージを試せます。<br>解説・会話・手順説明など、ジャンルを問わず使う字幕を想定した説明用デモです。</p><fieldset class="switches"><legend>調整イメージの設定</legend><label><input id="split" type="checkbox" checked><span>文章量を調整</span><small>複数ページへ</small></label><label><input id="size" type="checkbox" checked><span>文字サイズを調整</span><small>領域に合わせる</small></label><label><input id="line" type="checkbox" checked><span>改行を調整</span><small>読みやすく区切る</small></label></fieldset></div><div><div class="subtitle-preview"><span class="preview-label">字幕の説明イメージ</span><div class="neutral-screen" aria-hidden="true"><span class="mock-orbit"></span><span class="mock-line"></span><span class="mock-line"></span><span class="mock-line"></span></div><div class="subtitle-area"><p id="subtitle-text">まずは、伝えたい内容を短く整理してみましょう。</p></div><div class="preview-controls"><button id="previous" type="button" aria-label="前の字幕ページ">←</button><span id="page-status" role="status" aria-live="polite">1 / 2</span><button id="next" type="button" aria-label="次の字幕ページ">→</button></div></div><p class="caption">実際のプラグインの画面・描画ではありません。字幕の切替は文章量による配分のため、YMM4で音声との同期を確認してください。</p></div></div></section><noscript><p class="noscript">字幕の操作デモにはJavaScriptが必要です。機能紹介と説明文はそのまま読めます。</p></noscript>
     <section id="use-cases" class="content-section info-block" tabindex="-1">
       <h2>作業に合った製品を選ぶ</h2>
-          <div class="overview-grid lineup-grid">
-      <article class="product-card product-cut">
-        <h3><span class="product-purpose">カット編集</span> Cuefino Cut</h3>
-        <p>録画の波形と映像の変化を手がかりに、切る区間を選び、確認してからまとめて反映します。</p>
-        <p class="product-status">無料ベータ公開準備中</p>
-        <a href="../cut/">Cuefino Cut の詳細 <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="product-card product-script">
-        <h3><span class="product-purpose">台本と音声配置</span> Cuefino Script</h3>
-        <p>企画メモから台本を整え、キャラクターを割り当て、YMM4で音声の生成・配置を確認するまでを支援します。</p>
-        <p class="product-status">開発中・一部実機確認</p>
-        <a href="../script/">Cuefino Script の詳細 <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="product-card product-subtitle">
-        <h3><span class="product-purpose">字幕の読みやすさ</span> Cuefino Subtitle</h3>
-        <p>字幕の量と表示領域を確認し、改行やテロップの書式を、動画の内容や演出に合わせて整えます。</p>
-        <p class="product-status">開発中・一部実機確認</p>
-        <a href="../subtitle/">Cuefino Subtitle の詳細 <span aria-hidden="true">→</span></a>
-      </article>
-    </div>
+          <!-- BEGIN GENERATED: cards -->
+<div class="overview-grid lineup-grid">
+<article class="product-card product-cut">
+  <h3><span class="product-purpose">カット編集</span> Cuefino Cut</h3>
+  <p>録画の波形と映像の変化を手がかりに、切る区間を選び、確認してからまとめて反映します。</p>
+  <p class="product-status">無料ベータ公開準備中</p>
+  <a href="../cut/">Cuefino Cut の詳細 <span aria-hidden="true">→</span></a>
+</article>
+<article class="product-card product-script">
+  <h3><span class="product-purpose">台本と音声配置</span> Cuefino Script</h3>
+  <p>企画メモから台本を整え、キャラクターを割り当て、YMM4で音声の生成・配置を確認するまでを支援します。</p>
+  <p class="product-status">開発中</p>
+  <a href="../script/">Cuefino Script の詳細 <span aria-hidden="true">→</span></a>
+</article>
+<article class="product-card product-subtitle">
+  <h3><span class="product-purpose">字幕の読みやすさ</span> Cuefino Subtitle</h3>
+  <p>字幕の量と表示領域を確認し、改行やテロップの書式を、動画の内容や演出に合わせて整えます。</p>
+  <p class="product-status">開発中</p>
+  <a href="../subtitle/">Cuefino Subtitle の詳細 <span aria-hidden="true">→</span></a>
+</article>
+</div>
+<!-- END GENERATED: cards -->
     </section>
     <section id="feature-scope" class="content-section info-block" tabindex="-1">
       <h2>提供状況と確認範囲</h2>
@@ -69,4 +71,4 @@
       <p>区間、台本、字幕の候補は、動画の内容や演出に合わせて見直してください。<a href="../about/#workflow">開発理念と確認の流れ</a>をご覧ください。</p>
     </section>
     </div>
-  </main><footer class="site-footer"><div class="wrap"><a class="brand" href=".././">Cuefino <span class="brand-label">YMM4向け</span></a><p>開発・販売者 S0miro。ゆっくりMovieMaker4向けの非公式プラグインシリーズです。</p><a href="../safety/">利用上の注意・責任分担</a><span class="release-badge">制作中・配布準備中</span><nav class="info-footer" aria-label="運営とサポート"><a href="../feedback/">ご意見・ご要望</a><a href="../safety/#support">運営・お問い合わせ</a><a href="../preregister/#registration-privacy">登録情報の取り扱い</a><a href="https://x.com/S0miro7" target="_blank" rel="noopener noreferrer">公式X @S0miro7</a></nav></div></footer></body></html>
+  </main><footer class="site-footer"><div class="wrap"><a class="brand" href=".././">Cuefino <span class="brand-label">YMM4向け</span></a><p>開発・販売者 S0miro。ゆっくりMovieMaker4向けの非公式プラグインシリーズです。</p><a href="../safety/">利用上の注意・責任分担</a><nav class="info-footer" aria-label="運営とサポート"><a href="../feedback/">ご意見・ご要望</a><a href="../safety/#support">運営・お問い合わせ</a><a href="../preregister/#registration-privacy">登録情報の取り扱い</a><a href="https://x.com/S0miro7" target="_blank" rel="noopener noreferrer">公式X @S0miro7</a></nav></div></footer></body></html>

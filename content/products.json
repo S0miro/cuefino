@@ -1,0 +1,228 @@
+[
+  {
+    "id": "cut",
+    "name": "Cuefino Cut",
+    "short_name": "Cut",
+    "purpose": "カット編集",
+    "summary": "録画の波形と映像の変化を手がかりに、切る区間を選び、確認してからまとめて反映します。",
+    "audience": "実況やレビューなどの録画から、間や不要な区間を自分で見極めながら短くまとめたい方。",
+    "workflow": [
+      "録画を読み込み、波形・低音量区間・映像変化を確認する。",
+      "候補を見直し、必要な間を残しながらカット区間を調整する。",
+      "反映内容を確認して適用し、つなぎ目と音声を再生して確かめる。"
+    ],
+    "verification": "波形・映像の分析、区間編集、確認付き反映と復元支援は無料ベータ候補の機能です。対応形式・音声同期を含む実際の編集環境での検証が残っています。",
+    "pending": "動画の内容を理解するAIカット提案と、複数の音声トラックを同期して切る機能は次期開発・検証項目です。",
+    "environment": "Windows版YMM4向けに開発中です。対応するYMM4バージョン、動画形式、音声トラックの条件は提供時に案内します。低音量や映像変化は、切るかどうかを判断する手がかりです。",
+    "features": [
+      {
+        "id": "feature-1",
+        "name": "波形表示と低音量区間の検出",
+        "state": "candidate"
+      },
+      {
+        "id": "feature-2",
+        "name": "映像変化を分析し、確認する箇所を絞り込み",
+        "state": "candidate"
+      },
+      {
+        "id": "feature-3",
+        "name": "残す区間・カット区間の境界を編集",
+        "state": "candidate"
+      },
+      {
+        "id": "feature-4",
+        "name": "編集案を確認してから一括反映",
+        "state": "candidate"
+      },
+      {
+        "id": "feature-5",
+        "name": "対応操作の Undo / Redo と復元支援",
+        "state": "candidate"
+      }
+    ],
+    "offers": {
+      "beta": {
+        "state": "preparing",
+        "booth_url": null,
+        "price_jpy": null,
+        "release_date": null,
+        "features": null
+      },
+      "paid": {
+        "state": "development",
+        "booth_url": null,
+        "price_jpy": null,
+        "release_date": null,
+        "features": null
+      }
+    },
+    "related": [
+      "script",
+      "subtitle",
+      "suite"
+    ]
+  },
+  {
+    "id": "script",
+    "name": "Cuefino Script",
+    "short_name": "Script",
+    "purpose": "台本と音声配置",
+    "summary": "企画メモから台本を整え、キャラクターを割り当て、YMM4で音声の生成・配置を確認するまでを支援します。",
+    "audience": "解説や掛け合いの台本を書く方、キャラクターやシリーズごとの文体を繰り返し使いたい方。",
+    "workflow": [
+      "台本を書き始めるか、CSV・TSVを取り込む。",
+      "キャラクターやシリーズを設定し、必要な行だけ下書きや修正を行う。",
+      "音声と配置を確認し、原稿を保存する。"
+    ],
+    "verification": "台本編集から音声の生成・配置確認まで、代表的な操作の実機確認が進んでいます。",
+    "pending": "一部の実機確認と長尺の台本を使った評価が残っています。AI出力の内容は採用前に見直し、話し方や事実関係を確認してください。",
+    "environment": "Windows版YMM4向けに開発中です。対応バージョン、音声エンジンやAIサービスの条件は提供時の案内をご確認ください。",
+    "features": [
+      {
+        "id": "feature-1",
+        "name": "台本編集と CSV / TSV の入出力",
+        "state": "candidate"
+      },
+      {
+        "id": "feature-2",
+        "name": "キャラクター・シリーズ設定と参考文体の再利用",
+        "state": "candidate"
+      },
+      {
+        "id": "feature-3",
+        "name": "AIによる台本生成支援と、選択行だけの部分修正",
+        "state": "candidate"
+      },
+      {
+        "id": "feature-4",
+        "name": "YMM4での音声生成・配置確認",
+        "state": "candidate"
+      },
+      {
+        "id": "feature-5",
+        "name": "原稿の保存・復旧支援",
+        "state": "candidate"
+      }
+    ],
+    "offers": {
+      "beta": {
+        "state": "development",
+        "booth_url": null,
+        "price_jpy": null,
+        "release_date": null,
+        "features": null
+      },
+      "paid": {
+        "state": "development",
+        "booth_url": null,
+        "price_jpy": null,
+        "release_date": null,
+        "features": null
+      }
+    },
+    "related": [
+      "cut",
+      "subtitle",
+      "suite"
+    ]
+  },
+  {
+    "id": "subtitle",
+    "name": "Cuefino Subtitle",
+    "short_name": "Subtitle",
+    "purpose": "字幕の読みやすさ",
+    "summary": "字幕の量と表示領域を確認し、改行やテロップの書式を、動画の内容や演出に合わせて整えます。",
+    "audience": "字幕が長くなりやすい解説動画を作る方、テロップの統一感や背景との見やすさを整えたい方。",
+    "workflow": [
+      "対象の字幕を選び、収まりや背景との見やすさを確認する。",
+      "字幕の調整案や書式候補を見比べ、使うものを選ぶ。",
+      "採用した変更を確認して適用し、読みやすさと音声との同期を再生して確かめる。"
+    ],
+    "verification": "一部の字幕調整、確認付き反映、バックアップと Undo / Redo は、実際のYMM4で確認しています。",
+    "pending": "高度な装飾の自動適用、実AIの推薦品質、最新のCuefino製品と同じ環境での利用は開発・検証中です。",
+    "environment": "Windows版YMM4向けに開発中です。対応バージョンと、調整できる字幕の種類は提供時に案内します。字幕の音声同期と動画出力は適用後に確認してください。",
+    "features": [
+      {
+        "id": "feature-1",
+        "name": "字幕の文字量・表示領域の分析",
+        "state": "candidate"
+      },
+      {
+        "id": "feature-2",
+        "name": "改行・分割・文字サイズ調整",
+        "state": "candidate"
+      },
+      {
+        "id": "feature-3",
+        "name": "テロップ書式の推薦とプリセット管理",
+        "state": "candidate"
+      },
+      {
+        "id": "feature-4",
+        "name": "利用者の好みの学習と背景に応じた視認性評価",
+        "state": "candidate"
+      },
+      {
+        "id": "feature-5",
+        "name": "変更内容を確認してからの書式反映",
+        "state": "candidate"
+      }
+    ],
+    "offers": {
+      "beta": {
+        "state": "development",
+        "booth_url": null,
+        "price_jpy": null,
+        "release_date": null,
+        "features": null
+      },
+      "paid": {
+        "state": "development",
+        "booth_url": null,
+        "price_jpy": null,
+        "release_date": null,
+        "features": null
+      }
+    },
+    "related": [
+      "cut",
+      "script",
+      "suite"
+    ]
+  },
+  {
+    "id": "suite",
+    "name": "Cuefino Suite",
+    "short_name": "Suite",
+    "purpose": "統合製品構想",
+    "summary": "Cut・Script・Subtitleをまとめる統合製品を構想しています。",
+    "audience": null,
+    "workflow": [],
+    "verification": null,
+    "pending": "個別購入の合計額より割安にし、購入済み製品から差額でアップグレードできる方法を検討しています。決済・移行方法は未定です。",
+    "environment": "対応環境は検討中です。",
+    "features": [],
+    "offers": {
+      "beta": {
+        "state": "development",
+        "booth_url": null,
+        "price_jpy": null,
+        "release_date": null,
+        "features": null
+      },
+      "paid": {
+        "state": "development",
+        "booth_url": null,
+        "price_jpy": null,
+        "release_date": null,
+        "features": null
+      }
+    },
+    "related": [
+      "cut",
+      "script",
+      "subtitle"
+    ]
+  }
+]
